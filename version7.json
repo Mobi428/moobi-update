@@ -1,0 +1,8 @@
+{
+  "version": "0.1.0",
+  "code": "moobi-torch",
+  "apkUrl": "https://api.github.com/repos/Mobi428/moobi-apk/releases/assets/869204175",
+  "apkUrlOss": "https://apk.mobi428.top/releases/torch-v0.1.0-01k4jndja5.apk",
+  "note": "v0.1.0：首发（28 英雄 / 4535 条 SS14 榜单配置，网页本地打包）；本版由沙箱本地构建，未走 release.sh",
+  "released_by": "manual-local-build@0.1.0"
+}
