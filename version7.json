@@ -1,8 +1,8 @@
 {
-  "version": "0.2.0",
+  "version": "0.3.0",
   "code": "moobi-torch",
-  "apkUrl": "https://api.github.com/repos/Mobi428/moobi-apk/releases/assets/869236744",
-  "apkUrlOss": "https://apk.mobi428.top/releases/torch-v0.2.0-nqvs5nj8x1.apk",
-  "note": "v0.2.0：新增游戏公告页（官网公告每 30 分钟自动抓，首页横幅提醒，一键复制给我）；其余功能不变",
-  "released_by": "manual-local-build@0.2.0"
+  "apkUrl": "https://apk.mobi428.top/releases/torch-v0.3.0-744c10cb49.apk",
+  "apkUrlOss": "https://apk.mobi428.top/releases/torch-v0.3.0-744c10cb49.apk",
+  "note": "v0.3.0：改成纯壳——App 直接打开线上页面，以后改数据/换赛季不用重装，重开 App 就是新版；本地留一份兜底页，断网不白屏",
+  "released_by": "manual-local-build@0.3.0"
 }
