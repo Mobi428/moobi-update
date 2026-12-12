@@ -3,6 +3,5 @@
   "code": "moobi-torch",
   "apkUrl": "https://apk.mobi428.top/releases/torch-v0.3.0-744c10cb49.apk",
   "apkUrlOss": "https://apk.mobi428.top/releases/torch-v0.3.0-744c10cb49.apk",
-  "note": "v0.3.0：改成纯壳——App 直接打开线上页面，以后改数据/换赛季不用重装，重开 App 就是新版；本地留一份兜底页，断网不白屏",
-  "released_by": "manual-local-build@0.3.0"
+  "note": "v0.3.0：改成纯壳——App 直接打开线上页面，以后改数据/换赛季不用重装，重开 App 就是新版；本地留一份兜底页，断网不白屏"
 }
