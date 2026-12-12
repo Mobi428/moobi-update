@@ -3,7 +3,5 @@
   "code": "moobi-arch",
   "apkUrl": "https://api.github.com/repos/Mobi428/moobi-apk/releases/assets/752445216",
   "apkUrlOss": "https://apk.mobi428.top/releases/moobi-arch-v0.1.10-jwsszmmeve.apk",
-  "note": "v0.1.10：bump 0.1.9 -> 0.1.10（设备门禁发版）",
-  "released_by": "release.sh@0.1.10",
-  "released_sig": "f594e0a16014830693467f3f3d9b93a98007818c1d9ed70f0e433276ae04c0f1"
+  "note": "v0.1.10：bump 0.1.9 -> 0.1.10（设备门禁发版）"
 }
